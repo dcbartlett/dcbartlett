@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dcbartlett&theme=onedark&column=-1" />
+  <img src="https://"Applied AI"https://trophygithubreadmelang.cybee.dpdns.org/?username=dcbartlett&theme=onedark&column=-1" />
 </p>
 
 [![activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dcbartlett&theme=github-dark-dimmed&custom_title=dcbartlett%20Activity%20Graph&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)

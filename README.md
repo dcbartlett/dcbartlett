@@ -1,6 +1,6 @@
 
 <!-- <p align="center">
-<img alt="loficity" width="600px" src="https://github.com/HyunCafe/HyunCafe/raw/main/assests/loficity.gif"</img>
+  <img alt="loficity" width="600px" src="https://github.com/HyunCafe/HyunCafe/raw/main/assests/loficity.gif"</img>
 </p> -->
 
 <p align="center">
@@ -11,27 +11,26 @@
   <img src="https://github-profile-trophy.vercel.app/?username=dcbartlett&theme=onedark&column=-1" />
 </p>
 
-[![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=dcbartlett&theme=github-dark-dimmed&custom_title=dcbartlett%20Activity%20Graph&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dcbartlett&theme=github-dark-dimmed&custom_title=dcbartlett%20Activity%20Graph&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ```yaml
 name: Dennis Bartlett (They/Them)
-located_in: California
+located_in: Louisiana
 from: United States
-job: Head of Engineering
-company: Cline Bot Inc (https://github.com/cline)
-company: Gravelight Studios (https://github.com/Gravelight-Studio)
-availability:  Nope, Busy
+job: Founder
+company: Stealth Startup
 past experiences:
-  - ["Head of Engineering", "Agentic AI coder", "Cline Bot Inc", "San Francisco, CA", "2025-Now"]
-  - ["Chief Technical Officer", "Javascript and C++ Stacks", "Gravelight Studios", "Remote", "2024-Now"]
+  - ["Founder", "Stealth Startup", "Remote", "2026-now"]
+  - ["Chief Technical Officer", "Javascript and C++ Stacks", "Gravelight Studios", "Remote", "2024-2026"]
+  - ["Head of Engineering", "Agentic AI coder", "Cline Bot Inc", "San Francisco, CA", "2025-2025"]
   - ["Mentor", "Full Stack Javascript", "Coding Coach", "Remote", "2023-2025"]
   - ["Lead Software Engineer", "Client Application (React)", "Treez, Inc", "Remote", "2022-2023"]
   - ["Lead Software Engineer", "B2B Backend (NodeJS)", "Deluxe Corp.", "Remote", "2021-2022"]
   - ["Senior Software Engineer", "Contract (NodeJS/React)", "Vaco", "Remote", "2020-2021"]
   - ["Senior Software Engineering Manager", "NodeJS/React", "Red Ventures", "Charlotte, NC", "2019-2020"]
   - ["Solutions Architect", "Customer Mobile and WebApp (Java/React)", "Netspend", "Austin, TX", "2015-2019"]
-fields_of_interests: ["Applied AI", "PWA", "System Design", "Cyber Security"]
-technical_background: ["Large Scale Financial", "Applied AI"]
+fields_of_interests: ["Applied AI", "System Design", "Cyber Security"]
+technical_background: ["Applied AI", "Large Scale Financial"]
 skills: ["Web3", "React", "Typescript", "NodeJS", "Game Development"]
 to_learn: ["Blockchain", "Cryptography"]
 hobbies: ["Competitive Gaming", "IoT", "Hiking"]
